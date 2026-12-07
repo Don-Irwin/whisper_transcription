@@ -4,12 +4,20 @@ Turns recordings into text on your Mac, fully offline. It accepts any common aud
 or video format (Opus, WAV in any bit depth including 32-bit float, MP3, M4A, FLAC,
 OGG, MP4, MOV and more), one file or whole folders at a time.
 
-It replaces the older `final.sh` setup in `transcript/to_marianne/20250613`.
+# Bootstrap Script    
+
+
+```bash
+git clone https://github.com/Don-Irwin/whisper_transcription && cd ./whisper_transcription/ && bash ./bootstrap.sh
+```
+
 
 ## Quick start
 
+Run these from the project folder (wherever you cloned or copied it):
+
 ```bash
-cd /System/Volumes/Data/data/projects/whisper_transcription
+cd whisper_transcription                # the folder that holds this README
 ./bootstrap.sh                          # one-time setup (a few minutes; downloads about 1.5 GB)
 ./transcribe.sh ~/path/to/recording.opus
 ./transcribe.sh                         # no arguments: dictation window (microphone)
@@ -21,6 +29,17 @@ that it runs offline.
 
 You don't need to activate a virtual environment: `transcribe.sh` uses the
 project's own Python automatically, and you can run it from any folder.
+
+If you want the venv active in your terminal anyway (to run `pip` or `python`
+yourself), source its activate script from the project folder. It must be
+*sourced*; running it as a program (`bash venv/bin/activate`) changes nothing:
+
+```bash
+source venv/bin/activate     # zsh or bash; prompt shows (venv)
+deactivate                   # to leave
+```
+
+For fish or csh use `venv/bin/activate.fish` or `venv/bin/activate.csh`.
 
 ## Files
 
@@ -66,11 +85,12 @@ project's own Python automatically, and you can run it from any folder.
 
 ### Example: a recording on an external drive
 
-You can run the command from any folder and point it at a file anywhere, for
+You can run the command from any folder (replace `path/to/whisper_transcription`
+with wherever the project lives) and point it at a file anywhere, for
 example a field recorder's WAV on a USB drive:
 
 ```bash
-/System/Volumes/Data/data/projects/whisper_transcription/transcribe.sh \
+path/to/whisper_transcription/transcribe.sh \
     /Volumes/exteral_2gb/trip_media/20261116_photo_shooting_tutorial/narration/261116_164426_TrLR.WAV
 ```
 
