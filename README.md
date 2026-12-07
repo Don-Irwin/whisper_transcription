@@ -4,8 +4,18 @@ Turns recordings into text on your Mac, fully offline. It accepts any common aud
 or video format (Opus, WAV in any bit depth including 32-bit float, MP3, M4A, FLAC,
 OGG, MP4, MOV and more), one file or whole folders at a time.
 
-# Bootstrap Script    
+# Release Notes.      
 
+This solution is in alpha testing, fully tested on mac OSX M1 chip 8GB of ram.
+
+# System Requirements          
+
+#### OSX   
+#### Python 3.15 or higher   
+#### Homebrew    
+
+
+# Bootstrap Script    
 
 ```bash
 git clone https://github.com/Don-Irwin/whisper_transcription && cd ./whisper_transcription/ && bash ./bootstrap.sh
