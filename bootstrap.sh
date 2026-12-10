@@ -272,8 +272,9 @@ Setup complete.
 Live dictation window (microphone):
     ./transcribe.sh
 
-Transcribe a file (no need to activate anything):
-    ./transcribe.sh path/to/audio.opus
+Transcribe a file (no need to activate anything).
+sample mp3 included for demonstration:
+    ./transcribe.sh ./737_800_final_flight.mp3
 
 All options:
     ./transcribe.sh --help            (files)
