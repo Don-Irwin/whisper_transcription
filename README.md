@@ -16,7 +16,7 @@ MacBook Pro (Apple M4, 24 GB RAM) running macOS 26.7.3
 # System Requirements          
 
 #### OSX   
-#### Python 3.15 or higher   
+#### Python 3.12 or higher   
 #### Homebrew    
 
 
