@@ -6,7 +6,12 @@ OGG, MP4, MOV and more), one file or whole folders at a time.
 
 # Release Notes.      
 
-This solution is in alpha testing, fully tested on mac OSX M1 chip 8GB of ram.
+This solution is in alpha testing, fully tested on:   
+
+Mac OSX M1 chip 8GB of ram.   
+
+MacBook Pro (Apple M4, 24 GB RAM) running macOS 26.7.3
+
 
 # System Requirements          
 
