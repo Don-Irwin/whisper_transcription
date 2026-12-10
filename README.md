@@ -23,7 +23,7 @@ MacBook Pro (Apple M4, 24 GB RAM) running macOS 26.7.3
 # Bootstrap Script    
 
 ```bash
-git clone https://github.com/Don-Irwin/whisper_transcription && cd ./whisper_transcription/ && bash ./bootstrap.sh
+git clone https://github.com/Don-Irwin/whisper_transcription && cd ./whisper_transcription/ && bash ./bootstrap.sh && ./transcribe.sh ./737_800_final_flight.mp3
 ```
 
 
