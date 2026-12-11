@@ -72,7 +72,7 @@ For fish or csh use `venv/bin/activate.fish` or `venv/bin/activate.csh`.
 
 ```bash
 # One file
-./transcribe.sh interview.wav
+./transcribe.sh ./737_800_final_flight.mp3  
 
 # Several files, or a folder (every audio file inside it)
 ./transcribe.sh a.opus b.m4a
